@@ -1,0 +1,124 @@
+# CT-MRI Fusion Project .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyTorch & Machine Learning
+*.pth
+*.pt
+*.pkl
+*.pickle
+checkpoints/
+*.ckpt
+*.h5
+*.hdf5
+wandb/
+mlruns/
+.neptune/
+runs/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Dataset & Large Files (excluding datasets for repository size)
+CT-MRI/
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.tif
+*.dcm
+*.nii
+*.nii.gz
+
+# Results & Output Files
+project/results/fused_images/
+project/results/samples/
+project/results/*.png
+project/results/*.jpg
+project/results/*.pdf
+project/results/*.csv
+*.log
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Testing
+.coverage
+.pytest_cache/
+.tox/
+.nox/
+htmlcov/
+
+# Documentation
+docs/_build/
+.readthedocs.yml
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Large model files (if using Git LFS, comment these out)
+*.bin
+*.safetensors
+
+# Conda
+.conda/
